@@ -2355,5 +2355,68 @@
       ]
     },
     "post_id": "17937912036143118"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-11-29T11:30:26.307012+00:00",
+    "slot": "2026-11-29:h18",
+    "id": "18004009026010247",
+    "seed_id": "phi_044_baudrillard_simulacra",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "decode_chain",
+    "topic_tag": "Triết học",
+    "text": "Tại sao càng ngày ta càng hay thấy hụt hẫng trước những cảnh đẹp ngoài đời, dù đó là nơi mình từng mơ ước được đặt chân tới?",
+    "thread_replies": [
+      "Triết gia Jean Baudrillard gọi hiện tượng này là Siêu thực tại: khi các hình ảnh mô phỏng trở nên hấp dẫn và có sức nặng hơn cả thực tế gốc, ta vô thức dùng bản sao đã chỉnh sửa làm thước đo cho đời thật.",
+      "Đi một chuyến du lịch hay ngồi một quán cà phê đẹp, đôi khi ta không còn tận hưởng cảm giác lúc đó, mà chỉ mải căng thẳng căn đúng góc ảnh giống những gì mình từng thấy trên mạng trước khi đi.",
+      "Đến cả chuyện hẹn hò hay chọn lối sống cũng vậy, ta dễ tự so sánh cảm xúc thật đầy lộn xộn với những khung hình hoàn hảo của người khác.\n\nLần gần nhất bạn nhận ra mình đang sống vì tấm ảnh hơn là khoảnh khắc đó là khi nào?"
+    ],
+    "followup_reply": "Triết gia Jean Baudrillard gọi hiện tượng này là Siêu thực tại: khi các hình ảnh mô phỏng trở nên hấp dẫn và có sức nặng hơn cả thực tế gốc, ta vô thức dùng bản sao đã chỉnh sửa làm thước đo cho đời thật.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-11-29",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 5,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 11,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18004009026010247",
+    "followup_post_id": "18107631155335124",
+    "followup_post_ids": [
+      "18107631155335124",
+      "18174407407474843",
+      "18347874532260402"
+    ]
   }
 ]
