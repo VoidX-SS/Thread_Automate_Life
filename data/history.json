@@ -2154,5 +2154,90 @@
       ]
     },
     "post_id": "18154822072552210"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-11-29T00:30:32.653002+00:00",
+    "slot": "2026-11-29:h07",
+    "id": "18090141107704956",
+    "seed_id": "par_032_self_handicapping",
+    "pillar": "human_paradox",
+    "topic": "human_paradox",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Tại sao sát ngày thuyết trình hay kỳ thi quan trọng, nhiều người lại đột nhiên thức khuya xem phim hoặc cố tình không chuẩn bị kỹ?",
+    "thread_replies": [
+      "Trong tâm lý học, Berglas và Jones gọi đây là cơ chế Tự tạo rào cản (Self-Handicapping). Thay vì dốc hết sức, bộ não âm thầm dựng sẵn một cái cớ hợp lý trước khi cuộc chơi bắt đầu.",
+      "Nếu kết quả tệ, bạn có thể đổ tại hôm qua thiếu ngủ chứ không phải do mình kém. Còn nếu lỡ làm tốt, bạn lại càng thấy mình giỏi. Ta né tránh cố gắng hết mình chỉ vì sợ phát hiện giới hạn thật của bản thân chỉ tới đó.",
+      "Cơ chế này cũng hay lặp lại trong chuyện tình cảm: tỏ ra hờ hững trước để nếu người ta rời đi thì lòng tự trọng đỡ đau hơn.\n\nBạn từng tự ngáng chân mình kiểu này ở việc gì gần đây chưa?"
+    ],
+    "followup_reply": "Trong tâm lý học, Berglas và Jones gọi đây là cơ chế Tự tạo rào cản (Self-Handicapping). Thay vì dốc hết sức, bộ não âm thầm dựng sẵn một cái cớ hợp lý trước khi cuộc chơi bắt đầu.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-11-29",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18090141107704956",
+    "followup_post_id": "18173108458505063",
+    "followup_post_ids": [
+      "18173108458505063",
+      "17910763272656395",
+      "18127530184947341"
+    ]
+  },
+  {
+    "mode": "reply",
+    "at": "2026-11-29T00:32:06.463795+00:00",
+    "reply_to_id": "18142166587747486",
+    "parent_post_id": "18154822072552210",
+    "text": "Nhìn bức ảnh cũ là tự khắc tò mò muốn lục lại ngay ấy mà.",
+    "dry_run": false,
+    "source": "gemini_workhorse_reply",
+    "engine_version": "3.2",
+    "id": "18123102404092129"
+  },
+  {
+    "mode": "reply",
+    "at": "2026-11-29T00:32:06.463795+00:00",
+    "reply_to_id": "18118983485121896",
+    "parent_post_id": "18154822072552210",
+    "text": "Xóa hết ký ức đau buồn thì nhẹ nhõm thật, nhưng nhỡ mất luôn cả mấy bài học xương máu thì sao bạn.",
+    "dry_run": false,
+    "source": "gemini_workhorse_reply",
+    "engine_version": "3.2",
+    "id": "18135080470692024"
   }
 ]

@@ -457,6 +457,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-11-29T00:32:06.463795+00:00",
+        "age_hours": 68.03,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
       }
     },
     "18001702649826551": {
@@ -497,6 +509,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 59,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-11-29T00:32:06.463795+00:00",
+        "age_hours": 65.03,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "philosophy"
       }
     },
     "17929089357199675": {
@@ -508,6 +532,18 @@
         "quotes": 0,
         "collected_at": "2026-11-27T07:32:35.924607+00:00",
         "age_hours": 20.04,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 190,
+        "likes": 3,
+        "replies": 10,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-11-29T00:32:06.463795+00:00",
+        "age_hours": 61.03,
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "dilemma"
@@ -595,6 +631,34 @@
         "source": "threads_api",
         "format": "dilemma_poll",
         "pillar": "dilemma"
+      }
+    },
+    "18187279198423107": {
+      "h24": {
+        "views": 94,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-11-29T00:32:06.463795+00:00",
+        "age_hours": 20.03,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
+      }
+    },
+    "18152318143583929": {
+      "h24": {
+        "views": 210,
+        "likes": 5,
+        "replies": 0,
+        "reposts": 1,
+        "quotes": 0,
+        "collected_at": "2026-11-29T00:32:06.463795+00:00",
+        "age_hours": 24.03,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
       }
     }
   }
