@@ -601,6 +601,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "brain_glitch"
+      },
+      "h72": {
+        "views": 70,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-11-29T14:31:08.283890+00:00",
+        "age_hours": 62.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "brain_glitch"
       }
     },
     "17884337991543579": {
