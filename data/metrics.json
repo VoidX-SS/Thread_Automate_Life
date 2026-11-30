@@ -830,6 +830,20 @@
         "format": "decode_chain",
         "pillar": "philosophy"
       }
+    },
+    "18013267173005244": {
+      "h24": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-11-30T11:31:56.536018+00:00",
+        "age_hours": 21.02,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
+      }
     }
   }
 }
