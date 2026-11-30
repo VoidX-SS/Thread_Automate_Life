@@ -2577,5 +2577,65 @@
       ]
     },
     "post_id": "18130283491896510"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-11-30T07:30:30.120382+00:00",
+    "slot": "2026-11-30:h14",
+    "id": "17980247406151518",
+    "seed_id": "par_020_cognitive_dissonance",
+    "pillar": "human_paradox",
+    "topic": "human_paradox",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Khi lỡ ở lại một nơi làm mình kiệt sức,\nthay vì thừa nhận mình đã chọn nhầm,\nnão thường chọn cách dễ chịu hơn: tự bịa ra lý do để tin rằng đây vẫn là lựa chọn đúng.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-11-30",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 6,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "17980247406151518"
   }
 ]
