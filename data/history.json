@@ -2912,5 +2912,58 @@
       ]
     },
     "post_id": "18133552229489015"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-01T11:30:27.442984+00:00",
+    "slot": "2026-12-01:h18",
+    "id": "18244375456318694",
+    "seed_id": "par_008_dunning_kruger_nuance",
+    "pillar": "human_paradox",
+    "topic": "human_paradox",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Đôi khi sự tự nghi ngờ bản thân không phải vì bạn kém,\nmà vì bạn đã nhìn thấy đủ sâu để biết còn bao nhiêu thứ mình chưa kiểm soát được.\nSự khiêm tốn đôi khi chỉ là cái giá của việc hiểu biết.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-01",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 11,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18244375456318694"
   }
 ]
