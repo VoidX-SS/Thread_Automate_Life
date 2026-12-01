@@ -717,6 +717,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 98,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-01T00:31:06.676087+00:00",
+        "age_hours": 68.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
       }
     },
     "18152318143583929": {
@@ -757,6 +769,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 265,
+        "likes": 3,
+        "replies": 0,
+        "reposts": 1,
+        "quotes": 0,
+        "collected_at": "2026-12-01T00:31:06.676087+00:00",
+        "age_hours": 65.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "philosophy"
       }
     },
     "17929300335204388": {
@@ -768,6 +792,18 @@
         "quotes": 0,
         "collected_at": "2026-11-29T07:32:20.126306+00:00",
         "age_hours": 20.03,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "brain_glitch"
+      },
+      "h72": {
+        "views": 180,
+        "likes": 1,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-01T00:31:06.676087+00:00",
+        "age_hours": 61.01,
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "brain_glitch"
@@ -855,6 +891,34 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "dilemma"
+      }
+    },
+    "18130283491896510": {
+      "h24": {
+        "views": 55,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-01T00:31:06.676087+00:00",
+        "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
+      }
+    },
+    "18122776090972540": {
+      "h24": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-01T00:31:06.676087+00:00",
+        "age_hours": 24.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
       }
     }
   }
