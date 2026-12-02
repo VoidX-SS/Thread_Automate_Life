@@ -3018,5 +3018,68 @@
       ]
     },
     "post_id": "18438243586148491"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-02T00:30:29.434435+00:00",
+    "slot": "2026-12-02:h07",
+    "id": "18134840296827139",
+    "seed_id": "brn_008_tip_of_the_tongue",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao có những từ nhớ rõ nghĩa, nhớ cả chữ cái đầu mà cứ nghẹn ngay cổ họng không gọi tên nổi, nhưng hễ thôi không cố nữa thì nó lại tự trôi ra?",
+    "thread_replies": [
+      "Đây là hiện tượng Đầu lưỡi. Lúc đó não bạn không hề quên. Nó đã tìm đúng ngăn chứa ý nghĩa, thậm chí biết từ đó dài mấy âm tiết. Chỉ là đường nối từ vùng hiểu nghĩa sang hệ thống phát âm đang bị tắc nghẽn tạm thời.",
+      "Điều oái oăm là càng gồng lên ép mình phải nhớ ngay, tâm trí càng căng và nút thắt càng chặt. Đến lúc bạn buông lỏng, chuyển sang pha tách trà hay lướt chuyện khác, não được thả phanh thì câu chữ tự khắc nối lại mạch.",
+      "Cảm xúc hay chuyện tình cảm nhiều khi cũng y vậy. Lúc quá cố gắng kiểm soát hay ép mình phải tìm ra câu trả lời ngay trong đêm, đầu óc lại càng mù mịt. Gần đây bạn có quên mất tên một thứ gì quen thuộc ngay lúc cần nói nhất không?"
+    ],
+    "followup_reply": "Đây là hiện tượng Đầu lưỡi. Lúc đó não bạn không hề quên. Nó đã tìm đúng ngăn chứa ý nghĩa, thậm chí biết từ đó dài mấy âm tiết. Chỉ là đường nối từ vùng hiểu nghĩa sang hệ thống phát âm đang bị tắc nghẽn tạm thời.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-02",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18134840296827139",
+    "followup_post_id": "18122030714052376",
+    "followup_post_ids": [
+      "18122030714052376",
+      "18157760338535679",
+      "18293637595293983"
+    ]
   }
 ]
