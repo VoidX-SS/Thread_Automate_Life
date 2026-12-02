@@ -3081,5 +3081,58 @@
       "18157760338535679",
       "18293637595293983"
     ]
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-02T04:30:29.464088+00:00",
+    "slot": "2026-12-02:h11",
+    "id": "18124126730518346",
+    "seed_id": "dil_039_sleep_no_need",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "micro_dilemma",
+    "topic_tag": "Tâm lý học",
+    "text": "Nếu có viên thuốc giúp bạn khỏe khoắn mà không cần ngủ, lời thêm 8 tiếng mỗi ngày, nhưng bạn mất luôn ranh giới khép lại nỗi buồn hôm qua để bắt đầu ngày mới.\n\nBạn có dám uống không?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-02",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 4,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18124126730518346"
   }
 ]
