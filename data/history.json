@@ -3187,5 +3187,58 @@
       ]
     },
     "post_id": "18108900100999284"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-02T11:30:29.503747+00:00",
+    "slot": "2026-12-02:h18",
+    "id": "18348303787257984",
+    "seed_id": "phi_007_sorites_paradox",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "micro_dilemma",
+    "topic_tag": "Triết học",
+    "text": "Một thói quen xấu hay một mối quan hệ rạn nứt không bao giờ sụp đổ chỉ sau một đêm. Không có ngày cụ thể nào đánh dấu sự tan vỡ, chỉ có từng nhượng bộ nhỏ cộng dồn lại với nhau.\n\nLần gần đây nhất bạn dung túng cho điều gì quá lâu trước khi nhận ra nó đã thành một đống đổ nát?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 95,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-02",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 9,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18348303787257984"
   }
 ]
