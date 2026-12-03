@@ -3303,5 +3303,72 @@
       "18139512004710097",
       "18124866782005169"
     ]
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-03T00:30:28.284708+00:00",
+    "slot": "2026-12-03:h07",
+    "id": "18104880221430785",
+    "seed_id": "brn_016_inattentional_blindness",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Bạn không thực sự nhìn thấy mọi thứ đang diễn ra ngay trước mắt.\nBạn chỉ nhìn thấy những gì mà bộ não đang cấp băng thông chú ý vào lúc đó.\nPhần còn lại dù rành rành ra đấy cũng hóa vô hình.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 80,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-03",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18104880221430785"
   }
 ]
