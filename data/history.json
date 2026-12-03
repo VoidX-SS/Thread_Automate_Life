@@ -3370,5 +3370,61 @@
       ]
     },
     "post_id": "18104880221430785"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-03T04:30:32.308141+00:00",
+    "slot": "2026-12-03:h11",
+    "id": "18120522842583852",
+    "seed_id": "dil_021_time_vs_money",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Một công việc lương gấp đôi hiện tại nhưng cày 65 tiếng mỗi tuần suốt 5 năm, cuối ngày chỉ kịp ngủ rồi mai đi tiếp.\n\nHoặc mức lương vừa đủ dư dả nhẹ, đổi lại buổi tối và cuối tuần hoàn toàn thuộc về bạn. Bạn ưu tiên thời gian hay tiền bạc?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [
+      "Lương x2, cày 5n",
+      "Đủ sống, rảnh hơn"
+    ],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-03",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 4,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18120522842583852"
   }
 ]
