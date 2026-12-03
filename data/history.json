@@ -3472,5 +3472,68 @@
     },
     "post_id": "18194872909406989",
     "id": "18194872909406989"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-03T11:30:36.243763+00:00",
+    "slot": "2026-12-03:h18",
+    "id": "18111227624316239",
+    "seed_id": "brn_028_semantic_priming",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Tại sao chỉ cần lướt trúng một bài viết buồn vào sáng sớm, cả buổi hôm đó bạn bỗng thấy chuyện gì quanh mình cũng mang màu ảm đạm?",
+    "thread_replies": [
+      "Trong tâm lý học nhận thức, đó là hiệu ứng mồi ngữ nghĩa. Khi bạn vừa chạm vào một khái niệm như bác sĩ, não lập tức nhận diện từ y tá nhanh hơn vì các nút liên kết gần nhau đã được bật đèn xanh sẵn.",
+      "Tương tự, những gì bạn đọc trong 15 phút đầu ngày âm thầm quyết định luồng liên tưởng nào dễ trồi lên nhất suốt buổi sáng. Một tin nhắn lạnh nhạt hay một dòng trạng thái gắt gỏng đủ mồi sẵn cả tâm trạng.",
+      "Đổi lại, một trang sách tử tế hay vài dòng nhẹ nhàng lúc mới thức dậy cũng làm bộ não nhạy hơn với những điều dễ chịu. Sáng nay thứ đầu tiên bạn nạp vào tâm trí trước khi rời giường là gì?"
+    ],
+    "followup_reply": "Trong tâm lý học nhận thức, đó là hiệu ứng mồi ngữ nghĩa. Khi bạn vừa chạm vào một khái niệm như bác sĩ, não lập tức nhận diện từ y tá nhanh hơn vì các nút liên kết gần nhau đã được bật đèn xanh sẵn.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 89,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-03",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 6,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18111227624316239",
+    "followup_post_id": "18107427842342884",
+    "followup_post_ids": [
+      "18107427842342884",
+      "18006242636800611",
+      "18443857603197805"
+    ]
   }
 ]

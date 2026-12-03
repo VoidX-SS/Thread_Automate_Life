@@ -1220,6 +1220,20 @@
         "format": "micro_dilemma",
         "pillar": "philosophy"
       }
+    },
+    "18069040046541096": {
+      "h24": {
+        "views": 6,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-03T11:32:36.738960+00:00",
+        "age_hours": 21.04,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
+      }
     }
   }
 }
