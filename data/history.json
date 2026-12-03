@@ -3426,5 +3426,51 @@
       ]
     },
     "post_id": "18120522842583852"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-03T07:30:28.987035+00:00",
+    "slot": "2026-12-03:h14",
+    "seed_id": "reserve_v32_region_beta",
+    "pillar": "human_paradox",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Thứ giữ ta mắc kẹt lâu nhất hiếm khi là một cú sốc lớn.\n\nNó luôn là công việc hơi chán nhưng đủ sống, hoặc mối quan hệ hơi nhạt nhưng chưa đủ tệ để dứt khoát rời đi.",
+    "thread_replies": [],
+    "poll_options": [],
+    "topic": "human_paradox",
+    "followup_reply": "",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-03",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 4,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP429",
+          "attempts": 1,
+          "status": "failed:JSONDecodeError"
+        }
+      ]
+    },
+    "post_id": "18194872909406989",
+    "id": "18194872909406989"
   }
 ]
