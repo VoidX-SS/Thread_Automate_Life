@@ -1211,6 +1211,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 31,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-04T04:31:07.917092+00:00",
+        "age_hours": 62.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "philosophy"
       }
     },
     "18124126730518346": {
@@ -1309,6 +1321,20 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
+      }
+    },
+    "18194872909406989": {
+      "h24": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-04T04:31:07.917092+00:00",
+        "age_hours": 21.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
       }
     }
   }
