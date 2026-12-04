@@ -3588,5 +3588,58 @@
       ]
     },
     "post_id": "18230063038336111"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-04T00:30:35.718152+00:00",
+    "slot": "2026-12-04:h07",
+    "id": "17869037106693687",
+    "seed_id": "phi_027_paradox_of_hedonism",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "micro_dilemma",
+    "topic_tag": "Triết học",
+    "text": "Càng cố đo xem mình đã đủ vui chưa, khoảnh khắc đó càng nhanh tụt cảm xúc. Nhưng không đặt kỳ vọng gì lại sợ sống quá hờ hững với chính mình.\n\nBạn chọn chủ động săn tìm niềm vui, hay cứ đắm mình vào việc khác rồi để nó tự tới?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-04",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "17869037106693687"
   }
 ]
