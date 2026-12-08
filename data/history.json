@@ -4032,5 +4032,44 @@
       ]
     },
     "post_id": "17946980208098698"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-08T14:30:41.297841+00:00",
+    "slot": "2026-12-08:h21",
+    "seed_id": "reserve_v32_honest_friend",
+    "pillar": "dilemma",
+    "format": "micro_dilemma",
+    "topic_tag": "Tâm lý học",
+    "text": "Bạn thân sắp dồn hết tiền tiết kiệm vào một kế hoạch mà bạn nhìn thấy rõ rủi ro thua lỗ, nhưng họ đang rất háo hức.\n\nBạn nói thẳng chấp nhận sứt mẻ tình cảm hay góp ý nhẹ rồi để họ tự trải nghiệm?",
+    "thread_replies": [],
+    "poll_options": [],
+    "topic": "dilemma",
+    "followup_reply": "",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-08",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 8,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "failed:APIError"
+        }
+      ]
+    },
+    "post_id": "18026255219931793",
+    "id": "18026255219931793"
   }
 ]
