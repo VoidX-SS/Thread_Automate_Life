@@ -3919,5 +3919,65 @@
       ]
     },
     "post_id": "18404289154206708"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-08T07:30:29.554365+00:00",
+    "slot": "2026-12-08:h14",
+    "seed_id": "reserve_v32_spotlight",
+    "pillar": "human_paradox",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Câu nói hớ khiến bạn mất ngủ lúc 2 giờ sáng thường đã bị người nghe quên sạch sau 10 phút.\n\nAi cũng đang quá bận lo xem người khác nghĩ gì về họ.",
+    "thread_replies": [],
+    "poll_options": [],
+    "topic": "human_paradox",
+    "followup_reply": "",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-08",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 6,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP429",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_writer_repair",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:ValueError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "failed:JSONDecodeError"
+        }
+      ]
+    },
+    "post_id": "17996032683111493",
+    "id": "17996032683111493"
   }
 ]
