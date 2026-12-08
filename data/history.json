@@ -3979,5 +3979,58 @@
     },
     "post_id": "17996032683111493",
     "id": "17996032683111493"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-08T11:30:30.790944+00:00",
+    "slot": "2026-12-08:h18",
+    "id": "17946980208098698",
+    "seed_id": "phi_050_spinoza_understanding_emotions",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "repost_manifesto",
+    "topic_tag": "Triết học",
+    "text": "Cơn giận hay nỗi ghen tị chỉ thật sự mạnh khi bạn tin mình đang bị động cuốn theo nó.\n\nKhoảnh khắc bạn gọi tên được chính xác nguyên nhân kích hoạt cảm xúc ấy,\nnó lập tức mất đi một nửa quyền lực chi phối bạn.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-08",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 8,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "17946980208098698"
   }
 ]
