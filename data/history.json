@@ -3810,5 +3810,61 @@
       ]
     },
     "post_id": "18015663410770312"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-08T00:30:26.195947+00:00",
+    "slot": "2026-12-08:h07",
+    "id": "18027558353953498",
+    "seed_id": "dil_007_loss_gamble",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Đang cầm chắc khoản lỗ 50 triệu trong tay. Một là dừng lại chịu mất 50 triệu, hai là cược nốt một lần: may thì hòa vốn về 0đ, xui thì lỗ nặng thành 120 triệu.\n\nĐang ở thế thua, bạn chọn cắt lỗ hay đánh cược tiếp?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [
+      "Chịu mất 50tr",
+      "Cược 120tr / 0đ"
+    ],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-08",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18027558353953498"
   }
 ]

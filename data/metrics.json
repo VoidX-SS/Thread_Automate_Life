@@ -1237,6 +1237,18 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 11,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 140.01,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
       }
     },
     "18134840296827139": {
@@ -1265,6 +1277,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 137.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "philosophy"
       }
     },
     "18348303787257984": {
@@ -1276,6 +1300,18 @@
         "quotes": 0,
         "collected_at": "2026-12-03T07:33:54.237796+00:00",
         "age_hours": 20.06,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 133.01,
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "philosophy"
@@ -1293,6 +1329,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 6,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 130.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
       }
     },
     "18120522842583852": {
@@ -1304,6 +1352,18 @@
         "quotes": 0,
         "collected_at": "2026-12-04T00:31:25.337801+00:00",
         "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 116.01,
         "source": "threads_api",
         "format": "dilemma_poll",
         "pillar": "dilemma"
@@ -1321,6 +1381,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
+      },
+      "h72": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 120.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
       }
     },
     "18194872909406989": {
@@ -1332,6 +1404,18 @@
         "quotes": 0,
         "collected_at": "2026-12-04T04:31:07.917092+00:00",
         "age_hours": 21.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 113.01,
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "human_paradox"
@@ -1349,6 +1433,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "brain_glitch"
+      },
+      "h72": {
+        "views": 28,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 109.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "brain_glitch"
       }
     },
     "18230063038336111": {
@@ -1363,6 +1459,74 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 14,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 106.01,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
+      }
+    },
+    "18015663410770312": {
+      "h72": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 85.01,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
+      }
+    },
+    "17915118948483237": {
+      "h72": {
+        "views": 29,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 89.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
+      }
+    },
+    "17958964548039349": {
+      "h72": {
+        "views": 79,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 92.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
+      }
+    },
+    "17869037106693687": {
+      "h72": {
+        "views": 29,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-08T00:31:03.217494+00:00",
+        "age_hours": 96.01,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
       }
     }
   }
