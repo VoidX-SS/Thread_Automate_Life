@@ -4185,5 +4185,79 @@
       "18441543259182870",
       "18117024509124906"
     ]
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-09T07:30:28.528507+00:00",
+    "slot": "2026-12-09:h14",
+    "id": "18175288093475531",
+    "seed_id": "phi_008_paradox_of_tolerance",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "decode_chain",
+    "topic_tag": "Triết học",
+    "text": "Vì sao càng cố tỏ ra bao dung và nhường nhịn với tất cả mọi người, cuối cùng chính những người tử tế lại là người phải rời đi?",
+    "thread_replies": [
+      "Triết gia Karl Popper từng chỉ ra một nghịch lý mang tên Nghịch lý của sự khoan dung: nếu một tập thể bao dung vô điều kiện với cả những kẻ cực đoan bài trừ sự khoan dung, sớm muộn nhóm tử tế cũng bị lấn át và xóa sổ.",
+      "Trong một nhóm bạn, nơi làm việc hay tình cảm cũng y hệt vậy. Khi bạn ngại mang tiếng hẹp hòi nên cứ im lặng cho qua những hành vi thiếu tôn trọng, người độc hại sẽ coi đó là mặc định, còn người biết điều lại thấy ngột ngạt và tự rút lui.",
+      "Vạch ra ranh giới rõ ràng với thái độ gây tổn thương không phải là ích kỷ hay khắt khe. Đó là cách duy nhất để bảo vệ không gian tử tế cho những người xứng đáng. Gần đây bạn đã phải đặt lại ranh giới với điều gì để giữ bình yên cho mình?"
+    ],
+    "followup_reply": "Triết gia Karl Popper từng chỉ ra một nghịch lý mang tên Nghịch lý của sự khoan dung: nếu một tập thể bao dung vô điều kiện với cả những kẻ cực đoan bài trừ sự khoan dung, sớm muộn nhóm tử tế cũng bị lấn át và xóa sổ.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-09",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 6,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18175288093475531",
+    "followup_post_id": "18117071387170995",
+    "followup_post_ids": [
+      "18117071387170995",
+      "18083499218390275",
+      "18153927604562014"
+    ]
+  },
+  {
+    "mode": "reply",
+    "at": "2026-12-09T07:32:03.073953+00:00",
+    "reply_to_id": "17998695168061539",
+    "parent_post_id": "18203049988384191",
+    "text": "Nói thẳng ra là nhịn quen miệng nên tối về mệt quá mới xả đấy mà.",
+    "dry_run": false,
+    "source": "gemini_workhorse_reply",
+    "engine_version": "3.2",
+    "id": "18402257554165089"
   }
 ]
