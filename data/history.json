@@ -4124,5 +4124,66 @@
       ]
     },
     "post_id": "18114071819353279"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-09T04:30:36.752475+00:00",
+    "slot": "2026-12-09:h11",
+    "id": "18203049988384191",
+    "seed_id": "par_033_moral_licensing",
+    "pillar": "human_paradox",
+    "topic": "human_paradox",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao cứ sau một ngày làm việc tử tế, ăn uống lành mạnh hay nhường nhịn người khác, tối về ta lại rất dễ buông thả hoặc cáu kỉnh vô cớ?",
+    "thread_replies": [
+      "Trong tâm lý học, cơ chế này gọi là Cấp phép Đạo đức. Khi bạn vừa làm một việc tốt hoặc giữ kỷ luật như tập thể dục, ăn sạch hay giúp đỡ ai đó, não bộ liền tự cấp một tấm giấy phép ngầm để bạn cho phép mình được ích kỷ hoặc buông thả hơn một chút ngay sau đó.",
+      "Giống như đi tập 45 phút xong liền tự thưởng ly trà sữa full đường và bữa tối gấp đôi calo. Trong tình cảm cũng vậy: đôi khi vừa nhẫn nhịn cả tuần, ta dễ thấy mình có quyền lạnh nhạt hoặc đòi hỏi bù đắp. Gần đây bạn vừa tự thưởng gì cho sự ngoan ngoãn của mình?"
+    ],
+    "followup_reply": "Trong tâm lý học, cơ chế này gọi là Cấp phép Đạo đức. Khi bạn vừa làm một việc tốt hoặc giữ kỷ luật như tập thể dục, ăn sạch hay giúp đỡ ai đó, não bộ liền tự cấp một tấm giấy phép ngầm để bạn cho phép mình được ích kỷ hoặc buông thả hơn một chút ngay sau đó.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-09",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 4,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18203049988384191",
+    "followup_post_id": "18441543259182870",
+    "followup_post_ids": [
+      "18441543259182870",
+      "18117024509124906"
+    ]
   }
 ]
