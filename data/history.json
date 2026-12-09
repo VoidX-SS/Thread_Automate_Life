@@ -4259,5 +4259,68 @@
     "source": "gemini_workhorse_reply",
     "engine_version": "3.2",
     "id": "18402257554165089"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-09T11:30:29.957187+00:00",
+    "slot": "2026-12-09:h18",
+    "id": "18152513137570208",
+    "seed_id": "brn_049_mental_accounting_pain",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao rút tiền mặt trả cho một ly cà phê lại thấy hơi chững lại, còn quét mã QR hay quẹt thẻ thì tiêu bao nhiêu cũng thấy nhẹ tênh?",
+    "thread_replies": [
+      "Khi bạn rút từng tờ tiền mặt trao đi, vùng vỏ não thùy đảo xử lý cảm giác khó chịu sẽ lập tức sáng lên. Cái nhói nhẹ lúc mở ví đó chính là chiếc phanh tự nhiên giúp ta cân nhắc trước khi chi.",
+      "Ngược lại, thao tác quét mã QR hay quẹt thẻ tín dụng lại làm tê liệt tín hiệu phanh này. Theo mô tả của Drazen Prelec về cơn đau trả tiền, ví điện tử không làm ta giàu lên, nó chỉ gỡ bỏ cảm giác xót để tiền rời đi mượt hơn.",
+      "Đó là lý do cuối tháng mở sao kê, nhiều người hay giật mình vì toàn những khoản nhỏ xíu nhưng cộng lại thành con số lớn.\n\nBạn thường thấy xót ví hơn khi trả tiền mặt hay khi nhìn thông báo trừ tiền trong app?"
+    ],
+    "followup_reply": "Khi bạn rút từng tờ tiền mặt trao đi, vùng vỏ não thùy đảo xử lý cảm giác khó chịu sẽ lập tức sáng lên. Cái nhói nhẹ lúc mở ví đó chính là chiếc phanh tự nhiên giúp ta cân nhắc trước khi chi.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-09",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 4,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 10,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18152513137570208",
+    "followup_post_id": "18079402865743981",
+    "followup_post_ids": [
+      "18079402865743981",
+      "18649332151044822",
+      "18033718376876530"
+    ]
   }
 ]
