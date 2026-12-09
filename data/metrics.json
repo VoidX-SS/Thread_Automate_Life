@@ -1528,6 +1528,34 @@
         "format": "micro_dilemma",
         "pillar": "philosophy"
       }
+    },
+    "18404289154206708": {
+      "h24": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-09T00:31:30.655464+00:00",
+        "age_hours": 20.02,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
+      }
+    },
+    "18027558353953498": {
+      "h24": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-09T00:31:30.655464+00:00",
+        "age_hours": 24.02,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
+      }
     }
   }
 }
