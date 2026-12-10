@@ -1555,6 +1555,18 @@
         "source": "threads_api",
         "format": "dilemma_poll",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-10T14:31:26.826793+00:00",
+        "age_hours": 62.02,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
       }
     },
     "17996032683111493": {
