@@ -4505,5 +4505,58 @@
       ]
     },
     "post_id": "17910596499598882"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-10T07:30:26.715234+00:00",
+    "slot": "2026-12-10:h14",
+    "id": "18441691447160791",
+    "seed_id": "dil_047_small_fish_big_pond",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "micro_dilemma",
+    "topic_tag": "Tâm lý học",
+    "text": "Ở một môi trường vừa sức, bạn luôn được công nhận và thấy mình đủ giỏi.\nSang nơi toàn người xuất sắc, bạn học được rất nhiều nhưng ngày nào cũng thấy mình kém cỏi.\n\nBạn chọn sự tự tin hay chọn áp lực để lớn lên?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-10",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 9,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18441691447160791"
   }
 ]

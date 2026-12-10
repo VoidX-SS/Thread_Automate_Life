@@ -1640,6 +1640,20 @@
         "format": "decode_chain",
         "pillar": "philosophy"
       }
+    },
+    "18152513137570208": {
+      "h24": {
+        "views": 38,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-10T07:32:57.766430+00:00",
+        "age_hours": 20.04,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "brain_glitch"
+      }
     }
   }
 }
