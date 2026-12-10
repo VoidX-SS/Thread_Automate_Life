@@ -4378,5 +4378,79 @@
     },
     "post_id": "18225437848351221",
     "id": "18225437848351221"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-10T00:30:27.137905+00:00",
+    "slot": "2026-12-10:h07",
+    "id": "18139203109680186",
+    "seed_id": "par_037_social_loafing",
+    "pillar": "human_paradox",
+    "topic": "human_paradox",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao một việc nhỏ mà giao cho cả nhóm năm bảy người cùng làm lại thường chậm chạp và rời rạc hơn hẳn lúc chỉ có một người tự gánh?",
+    "thread_replies": [
+      "Từ thế kỷ 19, kỹ sư nông nghiệp Maximilien Ringelmann đã đo được điều này qua trò kéo co. Càng thêm người kéo chung một sợi dây, lực kéo trung bình của mỗi cá nhân lại càng tụt xuống rõ rệt thay vì tăng lên.",
+      "Trong công việc hay cả việc chung của một mối quan hệ cũng vậy. Khi vai trò không được tách rõ, ta rất dễ tự động giảm bớt phần cố gắng của mình vì mặc định đã có người khác gánh bớt.",
+      "Đó là lý do những dự án đông người nhưng mờ nhạt ranh giới thường dễ rơi vào cảnh cha chung không ai khóc. Bạn thường nhận làm luôn phần việc bị bỏ ngỏ, hay chọn đứng nhìn để cả nhóm tự chịu trách nhiệm?"
+    ],
+    "followup_reply": "Từ thế kỷ 19, kỹ sư nông nghiệp Maximilien Ringelmann đã đo được điều này qua trò kéo co. Càng thêm người kéo chung một sợi dây, lực kéo trung bình của mỗi cá nhân lại càng tụt xuống rõ rệt thay vì tăng lên.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-10",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18139203109680186",
+    "followup_post_id": "17880554046678188",
+    "followup_post_ids": [
+      "17880554046678188",
+      "18164378191459997",
+      "18095527721694628"
+    ]
+  },
+  {
+    "mode": "reply",
+    "at": "2026-12-10T00:31:52.820571+00:00",
+    "reply_to_id": "18663392194003939",
+    "parent_post_id": "18225437848351221",
+    "text": "Có thời gian nghỉ ngơi để học thêm mấy thứ mình thích vẫn sướng hơn bán mạng cho công việc nhỉ.",
+    "dry_run": false,
+    "source": "gemini_workhorse_reply",
+    "engine_version": "3.2",
+    "id": "17948951442375247"
   }
 ]
