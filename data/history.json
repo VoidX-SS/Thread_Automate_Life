@@ -4452,5 +4452,58 @@
     "source": "gemini_workhorse_reply",
     "engine_version": "3.2",
     "id": "17948951442375247"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-10T04:30:30.454745+00:00",
+    "slot": "2026-12-10:h11",
+    "id": "17910596499598882",
+    "seed_id": "phi_042_byung_chul_han_burnout",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "repost_manifesto",
+    "topic_tag": "Triết học",
+    "text": "Con người hiện đại không còn bị ép buộc bởi ai khác.\nTa tự bóc lột chính mình dưới vỏ bọc của tự do và khát vọng vươn lên.\n\nĐến mức khi nằm nghỉ ngơi vào cuối tuần, lòng vẫn nặng trĩu tội lỗi vì thấy mình chưa làm đủ nhiều.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-10",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 7,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "17910596499598882"
   }
 ]
