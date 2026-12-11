@@ -4826,5 +4826,65 @@
       ]
     },
     "post_id": "18121188899610830"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-11T11:30:28.214875+00:00",
+    "slot": "2026-12-11:h18",
+    "id": "17952514221359891",
+    "seed_id": "phi_043_bauman_liquid_modernity",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "micro_dilemma",
+    "topic_tag": "Triết học",
+    "text": "Tự do đổi việc, đổi chỗ ở hay chuyển hướng mối quan hệ nghe rất hấp dẫn cho đến khi ta nhận ra không còn gì đủ vững chãi để dựa vào lâu dài.\n\nGiữa sự lỏng lẻo đầy cơ hội và một điểm tựa cũ kỹ nhưng bền chặt, bạn thấy bên nào mệt mỏi hơn?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 80,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-11",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 9,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:ValueError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        }
+      ]
+    },
+    "post_id": "17952514221359891"
   }
 ]
