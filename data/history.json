@@ -4886,5 +4886,68 @@
       ]
     },
     "post_id": "17952514221359891"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-11T14:30:30.974160+00:00",
+    "slot": "2026-12-11:h21",
+    "id": "18142314886632516",
+    "seed_id": "par_030_just_world_fallacy",
+    "pillar": "human_paradox",
+    "topic": "human_paradox",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao khi thấy ai đó gặp chuyện xui rủi, phản xạ đầu tiên của nhiều người lại là đi tìm xem họ đã làm sai ở đâu?",
+    "thread_replies": [
+      "Nhà tâm lý học Melvin Lerner gọi đây là ngụy biện thế giới công bằng. Bộ não rất sợ thừa nhận rằng tai ương có thể rơi xuống đầu bất kỳ ai một cách ngẫu nhiên, nên nó tự vẽ ra quy luật nhân quả để cảm thấy an toàn.",
+      "Khi tin rằng người gặp nạn chắc hẳn có phần lỗi của họ, ta vô thức tự trấn an mình: chỉ cần sống cẩn thận hơn họ thì chuyện xấu sẽ không tìm tới mình. Đó là gốc rễ thầm lặng của thói quen đổ lỗi cho nạn nhân.",
+      "Cũng vì vậy mà khi tự mình vấp ngã, ta hay tự dằn vặt quá mức dù biến cố nằm ngoài tầm kiểm soát. Bạn đã bao giờ thấy mình phán xét người khác chỉ để tự trấn an nỗi sợ của bản thân chưa?"
+    ],
+    "followup_reply": "Nhà tâm lý học Melvin Lerner gọi đây là ngụy biện thế giới công bằng. Bộ não rất sợ thừa nhận rằng tai ương có thể rơi xuống đầu bất kỳ ai một cách ngẫu nhiên, nên nó tự vẽ ra quy luật nhân quả để cảm thấy an toàn.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-11",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 4,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 11,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18142314886632516",
+    "followup_post_id": "17914726419596747",
+    "followup_post_ids": [
+      "17914726419596747",
+      "18161166061518336",
+      "18173356087471218"
+    ]
   }
 ]
