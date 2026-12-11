@@ -1770,6 +1770,20 @@
         "format": "micro_dilemma",
         "pillar": "dilemma"
       }
+    },
+    "17918129256664657": {
+      "h24": {
+        "views": 120,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-11T07:31:00.706332+00:00",
+        "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
+      }
     }
   }
 }

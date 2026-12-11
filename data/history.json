@@ -4773,5 +4773,58 @@
       ]
     },
     "post_id": "17878488207639433"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-11T07:30:26.214574+00:00",
+    "slot": "2026-12-11:h14",
+    "id": "18121188899610830",
+    "seed_id": "brn_043_call_of_the_void",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Đôi khi ý nghĩ kỳ quặc vụt qua đầu khi đứng ở ban công cao không phải mong muốn thật.\n\nĐó chỉ là cách bộ não thử nghiệm kịch bản nguy hiểm rồi diễn giải ngược để ép bạn lùi lại an toàn.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 84,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-11",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 7,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18121188899610830"
   }
 ]
