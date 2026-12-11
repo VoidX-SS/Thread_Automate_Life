@@ -4717,5 +4717,61 @@
       ]
     },
     "post_id": "18022326116982439"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-11T04:30:26.094468+00:00",
+    "slot": "2026-12-11:h11",
+    "id": "17878488207639433",
+    "seed_id": "dil_013_happiness_vs_meaning",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Một cuộc đời êm ả, ít áp lực, tối nào cũng ngủ ngon nhưng trôi qua khá lặng lẽ.\n\nVà một cuộc đời có mục đích lớn, nhiều dấu ấn nhưng đi kèm trách nhiệm nặng và lắm đêm căng thẳng.\n\nCho 10 năm tới, bạn chọn hướng nào?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [
+      "Bình yên nhẹ đầu",
+      "Ý nghĩa dù mệt"
+    ],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-11",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 4,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "17878488207639433"
   }
 ]
