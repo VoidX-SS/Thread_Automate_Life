@@ -1671,6 +1671,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 281,
+        "likes": 0,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T00:31:06.355419+00:00",
+        "age_hours": 68.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
       }
     },
     "18114071819353279": {
@@ -1711,6 +1723,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 7,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T00:31:06.355419+00:00",
+        "age_hours": 65.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "philosophy"
       }
     },
     "18152513137570208": {
@@ -1722,6 +1746,18 @@
         "quotes": 0,
         "collected_at": "2026-12-10T07:32:57.766430+00:00",
         "age_hours": 20.04,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "brain_glitch"
+      },
+      "h72": {
+        "views": 39,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T00:31:06.355419+00:00",
+        "age_hours": 61.01,
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "brain_glitch"
@@ -1809,6 +1845,34 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "philosophy"
+      }
+    },
+    "17878488207639433": {
+      "h24": {
+        "views": 22,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T00:31:06.355419+00:00",
+        "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
+      }
+    },
+    "18022326116982439": {
+      "h24": {
+        "views": 84,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T00:31:06.355419+00:00",
+        "age_hours": 24.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
       }
     }
   }
