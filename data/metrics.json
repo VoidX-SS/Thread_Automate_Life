@@ -1900,6 +1900,20 @@
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
       }
+    },
+    "17952514221359891": {
+      "h24": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T07:31:26.603255+00:00",
+        "age_hours": 20.02,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
+      }
     }
   }
 }
