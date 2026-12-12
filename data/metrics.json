@@ -1815,6 +1815,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 16,
+        "likes": 1,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T14:31:51.597917+00:00",
+        "age_hours": 62.02,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
       }
     },
     "18441691447160791": {

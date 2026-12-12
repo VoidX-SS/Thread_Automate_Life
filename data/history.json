@@ -5164,5 +5164,75 @@
       ]
     },
     "post_id": "18151830610570658"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-12T14:30:26.138312+00:00",
+    "slot": "2026-12-12:h21",
+    "id": "18139810681671260",
+    "seed_id": "par_012_pratfall_effect",
+    "pillar": "human_paradox",
+    "topic": "human_paradox",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao một người lúc nào cũng chỉn chu hoàn hảo lại thường tạo cảm giác khó gần, còn người giỏi nhưng đôi khi hơi hậu đậu lại dễ khiến người khác mến hơn?",
+    "thread_replies": [
+      "Trong tâm lý học, đây là Hiệu ứng Vấp ngã (Pratfall Effect). Thí nghiệm năm 1966 của Elliot Aronson cho thấy một người vốn đã có năng lực cao khi mắc một lỗi nhỏ vô hại như làm đổ cà phê lại trở nên đáng mến hơn hẳn.",
+      "Nhưng có một điều kiện ngầm: hiệu ứng này chỉ hoạt động khi người đó đã đủ giỏi. Nếu một người bị xem là năng lực kém mà mắc lỗi tương tự, họ sẽ bị đánh giá thấp đi thêm.",
+      "Trong chuyện tình cảm hay kết bạn cũng vậy, sự hoàn hảo không tì vết đôi khi tạo ra khoảng cách lạnh lẽo. Một vết xước nhỏ trung thực mới khiến ta thấy ở cạnh họ thật an toàn. Bạn dễ rung động trước người luôn đúng, hay người dám lộ chút vụng về?"
+    ],
+    "followup_reply": "Trong tâm lý học, đây là Hiệu ứng Vấp ngã (Pratfall Effect). Thí nghiệm năm 1966 của Elliot Aronson cho thấy một người vốn đã có năng lực cao khi mắc một lỗi nhỏ vô hại như làm đổ cà phê lại trở nên đáng mến hơn hẳn.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 80,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-12",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 6,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 9,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18139810681671260",
+    "followup_post_id": "18122585150605587",
+    "followup_post_ids": [
+      "18122585150605587",
+      "18160691281518317",
+      "18135616393800420"
+    ]
   }
 ]
