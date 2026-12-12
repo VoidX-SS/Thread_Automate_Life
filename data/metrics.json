@@ -1775,6 +1775,18 @@
         "source": "threads_api",
         "format": "dilemma_poll",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 22,
+        "likes": 0,
+        "replies": 2,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T04:30:58.651554+00:00",
+        "age_hours": 62.01,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
       }
     },
     "17910596499598882": {
@@ -1873,6 +1885,20 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "human_paradox"
+      }
+    },
+    "18121188899610830": {
+      "h24": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T04:30:58.651554+00:00",
+        "age_hours": 21.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
       }
     }
   }

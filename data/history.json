@@ -5002,5 +5002,58 @@
       ]
     },
     "post_id": "18156026191503607"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-12T04:30:30.465119+00:00",
+    "slot": "2026-12-12:h11",
+    "id": "18075983831498255",
+    "seed_id": "phi_024_gettier_problem",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "micro_dilemma",
+    "topic_tag": "Triết học",
+    "text": "Bạn nhìn đồng hồ thấy chỉ 3 giờ và đúng lúc đó là 3 giờ thật, nhưng hóa ra đồng hồ đã chết đứng từ hôm qua.\n\nNếu chọn đúng người hay đi đúng đường chỉ nhờ một suy đoán sai bét mà ăn may, bạn vẫn tin vào cách chọn đó chứ?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-12",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 4,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18075983831498255"
   }
 ]
