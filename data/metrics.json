@@ -1914,6 +1914,20 @@
         "format": "micro_dilemma",
         "pillar": "philosophy"
       }
+    },
+    "18142314886632516": {
+      "h24": {
+        "views": 14,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-12T11:31:00.212269+00:00",
+        "age_hours": 21.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
+      }
     }
   }
 }

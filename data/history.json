@@ -5108,5 +5108,61 @@
       ]
     },
     "post_id": "18013984622778212"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-12T11:30:27.234841+00:00",
+    "slot": "2026-12-12:h18",
+    "id": "18151830610570658",
+    "seed_id": "dil_023_perfect_lie_relationship",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Một người bạn bạn rất quý, hiện tại đối xử với bạn cực kỳ tốt, nhưng hóa ra 3 năm trước từng nói xấu sau lưng bạn.\n\nĐứng giữa sự thật có thể làm gãy kết nối và sự bình yên đang có, bạn chọn biết rõ hay cứ để yên như cũ?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [
+      "Muốn biết hết",
+      "Khỏi biết cho êm"
+    ],
+    "source": "gemini_editor",
+    "editor_score": 80,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-12",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 4,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 8,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18151830610570658"
   }
 ]
