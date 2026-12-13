@@ -5297,5 +5297,68 @@
       "17878174671693142",
       "18103334405670380"
     ]
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-13T04:30:33.742843+00:00",
+    "slot": "2026-12-13:h11",
+    "id": "17893125405492522",
+    "seed_id": "phi_014_premeditatio_malorum",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "decode_chain",
+    "topic_tag": "Triết học",
+    "text": "Vì sao càng cố nghĩ tích cực và tự nhủ mọi chuyện rồi sẽ ổn, nỗi lo trong đầu lại càng phình to hơn?",
+    "thread_replies": [
+      "Triết gia Seneca gọi cách giải tỏa ngược đời này là Premeditatio Malorum, tức chủ động hình dung trước nghịch cảnh.\n\nThay vì ép mình lạc quan, ông khuyên thỉnh thoảng hãy nhìn thẳng vào kịch bản tệ nhất có thể xảy ra.",
+      "Nỗi sợ thường phình to nhất khi nó còn mơ hồ trong bóng tối. Lúc bạn gọi tên rõ ràng chuyện xấu nhất là mất việc, chia tay hay cạn tiền, bộ não bắt đầu chuyển từ hoảng loạn sang tính đường lui.\n\nKhi đã có phương án dự phòng, cảm giác bất lực giảm hẳn.",
+      "Không phải bi quan, mà là chuẩn bị tâm lý để không bị đánh úp khi sóng gió tới.\n\nMỗi lần overthinking ban đêm, bạn thường né tránh hay ngồi vạch thẳng kịch bản xấu nhất ra để đối diện?"
+    ],
+    "followup_reply": "Triết gia Seneca gọi cách giải tỏa ngược đời này là Premeditatio Malorum, tức chủ động hình dung trước nghịch cảnh.\n\nThay vì ép mình lạc quan, ông khuyên thỉnh thoảng hãy nhìn thẳng vào kịch bản tệ nhất có thể xảy ra.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-13",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 4,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "17893125405492522",
+    "followup_post_id": "18142178998630703",
+    "followup_post_ids": [
+      "18142178998630703",
+      "18238601677335080",
+      "17984766390137533"
+    ]
   }
 ]
