@@ -2030,6 +2030,20 @@
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
       }
+    },
+    "18151830610570658": {
+      "h24": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-13T07:30:52.155920+00:00",
+        "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
+      }
     }
   }
 }
