@@ -2044,6 +2044,20 @@
         "format": "dilemma_poll",
         "pillar": "dilemma"
       }
+    },
+    "18139810681671260": {
+      "h24": {
+        "views": 69,
+        "likes": 1,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-13T11:30:55.002763+00:00",
+        "age_hours": 21.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
+      }
     }
   }
 }

@@ -5413,5 +5413,61 @@
       ]
     },
     "post_id": "18081947954442512"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-13T11:30:27.669199+00:00",
+    "slot": "2026-12-13:h18",
+    "id": "18110939930192498",
+    "seed_id": "dil_008_ultimatum_game",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Ai đó được phát 10 triệu để chia tùy ý cho bạn. Nếu bạn gật đầu, cả hai nhận tiền. Nếu bạn từ chối, cả hai đều trắng tay.\n\nHọ chỉ chia bạn 1 triệu và giữ 9 triệu cho mình. Bạn nhận cho đỡ thiệt, hay hủy luôn cho công bằng?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [
+      "Nhận 1 triệu",
+      "Hủy, trắng tay"
+    ],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-13",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 4,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 8,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18110939930192498"
   }
 ]
