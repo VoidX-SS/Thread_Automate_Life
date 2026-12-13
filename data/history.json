@@ -5234,5 +5234,68 @@
       "18160691281518317",
       "18135616393800420"
     ]
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-13T00:30:29.086049+00:00",
+    "slot": "2026-12-13:h07",
+    "id": "18144999469543417",
+    "seed_id": "brn_046_serial_position_effect",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao trong một cuộc trò chuyện hay buổi phỏng vấn, người ta thường chỉ nhớ rõ ấn tượng lúc mới gặp và khoảnh khắc lúc ra về?",
+    "thread_replies": [
+      "Đây là Hiệu ứng Vị trí Chuỗi của bộ não. Khi tiếp nhận một danh sách hay chuỗi thông tin, những gì xuất hiện đầu tiên dễ được đẩy vào trí nhớ dài hạn, còn phần cuối vẫn đang nằm sẵn trong trí nhớ ngắn hạn nên rất rõ nét.",
+      "Còn toàn bộ khúc giữa lại là vùng dễ bị trôi đi nhất. Đó là lý do khi bạn kể một câu chuyện dài hoặc thuyết trình, nếu dồn hết ý hay vào đoạn giữa mà mở đầu nhạt, kết thúc vội, người nghe gần như chẳng đọng lại bao nhiêu.",
+      "Trong tình cảm cũng vậy, người ta nhớ rất kỹ lần đầu rung động và câu nói sau cùng lúc chia tay, còn những ngày êm đềm ở giữa lại dễ quên. Nếu chuẩn bị nói một chuyện quan trọng, bạn thường chọn nói ngay đầu buổi hay chốt lại lúc cuối?"
+    ],
+    "followup_reply": "Đây là Hiệu ứng Vị trí Chuỗi của bộ não. Khi tiếp nhận một danh sách hay chuỗi thông tin, những gì xuất hiện đầu tiên dễ được đẩy vào trí nhớ dài hạn, còn phần cuối vẫn đang nằm sẵn trong trí nhớ ngắn hạn nên rất rõ nét.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-13",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18144999469543417",
+    "followup_post_id": "17924541525467714",
+    "followup_post_ids": [
+      "17924541525467714",
+      "17878174671693142",
+      "18103334405670380"
+    ]
   }
 ]

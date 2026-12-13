@@ -1801,6 +1801,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 40,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-13T00:32:57.104127+00:00",
+        "age_hours": 68.04,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "philosophy"
       }
     },
     "18139203109680186": {
@@ -1841,6 +1853,18 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 21,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-13T00:32:57.104127+00:00",
+        "age_hours": 65.04,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
       }
     },
     "17918129256664657": {
@@ -1852,6 +1876,18 @@
         "quotes": 0,
         "collected_at": "2026-12-11T07:31:00.706332+00:00",
         "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
+      },
+      "h72": {
+        "views": 121,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-13T00:32:57.104127+00:00",
+        "age_hours": 61.04,
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
@@ -1939,6 +1975,34 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "human_paradox"
+      }
+    },
+    "18075983831498255": {
+      "h24": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-13T00:32:57.104127+00:00",
+        "age_hours": 20.04,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
+      }
+    },
+    "18156026191503607": {
+      "h24": {
+        "views": 66,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-13T00:32:57.104127+00:00",
+        "age_hours": 24.04,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
       }
     }
   }
