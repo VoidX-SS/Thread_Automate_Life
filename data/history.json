@@ -5702,5 +5702,52 @@
     "source": "gemini_workhorse_reply",
     "engine_version": "3.2",
     "id": "18498753184109704"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-14T14:30:37.957592+00:00",
+    "slot": "2026-12-14:h21",
+    "seed_id": "reserve_v32_doorway_chain",
+    "pillar": "brain_glitch",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Bước từ phòng ngủ sang bếp rồi đứng hình quên sạch mình sang để lấy gì. Không phải trí nhớ bạn xuống cấp đâu.",
+    "thread_replies": [
+      "Các nhà nghiên cứu nhận thức gọi đây là Hiệu ứng Khung cửa. Mỗi lần đi qua cửa sang không gian mới, não tự tạo một ranh giới sự kiện và dọn bớt trí nhớ ngắn hạn của căn phòng cũ để giải phóng RAM.",
+      "Thú vị là đôi khi chỉ cần quay ngược lại căn phòng ban đầu vài giây, bối cảnh cũ sẽ mở khóa lại đúng ý định bạn vừa quên.\n\nBạn từng phải đi ngược lại phòng cũ mới nhớ việc cần làm bao giờ chưa?"
+    ],
+    "poll_options": [],
+    "topic": "brain_glitch",
+    "followup_reply": "Các nhà nghiên cứu nhận thức gọi đây là Hiệu ứng Khung cửa. Mỗi lần đi qua cửa sang không gian mới, não tự tạo một ranh giới sự kiện và dọn bớt trí nhớ ngắn hạn của căn phòng cũ để giải phóng RAM.",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-14",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 11,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "failed:APIError"
+        }
+      ]
+    },
+    "post_id": "17978777874183708",
+    "followup_post_id": "18123004375784550",
+    "followup_post_ids": [
+      "18123004375784550",
+      "18236392660332928"
+    ],
+    "id": "17978777874183708"
   }
 ]
