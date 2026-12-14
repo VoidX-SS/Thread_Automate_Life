@@ -5638,5 +5638,69 @@
       "18041217200894516",
       "18024326042941075"
     ]
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-14T11:30:26.427688+00:00",
+    "slot": "2026-12-14:h18",
+    "id": "18504875491105046",
+    "seed_id": "phi_021_hume_is_ought",
+    "pillar": "philosophy",
+    "topic": "philosophy",
+    "format": "micro_dilemma",
+    "topic_tag": "Triết học",
+    "text": "Mọi người xung quanh đều chấp nhận chịu thiệt một chút và bảo nhau xưa giờ vẫn thế.\n\nKhi biết rõ thói quen số đông đó không hề hợp lý, bạn chọn nhắm mắt theo cho yên chuyện hay tự bước ra dù bị coi là lập dị?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 89,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-14",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 9,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18504875491105046"
+  },
+  {
+    "mode": "reply",
+    "at": "2026-12-14T11:34:57.451471+00:00",
+    "reply_to_id": "18156007693555450",
+    "parent_post_id": "18039710642665773",
+    "text": "Ý là dù là máy hay người thật thì lúc buồn mình vẫn thấy được xoa dịu hả bạn?",
+    "dry_run": false,
+    "source": "gemini_workhorse_reply",
+    "engine_version": "3.2",
+    "id": "18498753184109704"
   }
 ]

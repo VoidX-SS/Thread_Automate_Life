@@ -2174,6 +2174,20 @@
         "format": "repost_manifesto",
         "pillar": "human_paradox"
       }
+    },
+    "18039710642665773": {
+      "h24": {
+        "views": 52,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-14T11:34:57.451471+00:00",
+        "age_hours": 21.07,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
+      }
     }
   }
 }
