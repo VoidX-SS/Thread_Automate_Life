@@ -5967,5 +5967,58 @@
       ]
     },
     "post_id": "18004188827820907"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-15T14:30:27.506529+00:00",
+    "slot": "2026-12-15:h21",
+    "seed_id": "reserve_v32_future_self",
+    "pillar": "human_paradox",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Khi nghĩ về bản thân mình 10 năm sau, não bộ phản ứng gần giống lúc nghĩ về một người lạ.\n\nĐó là lý do ta thức khuya và tiêu quá tay hôm nay rất nhẹ nhàng, vì trong vô thức ta đang đẩy hóa đơn cho người lạ đó trả.",
+    "thread_replies": [],
+    "poll_options": [],
+    "topic": "human_paradox",
+    "followup_reply": "",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-15",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 9,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 2,
+          "status": "ok_attempt_2"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:APIError"
+        }
+      ]
+    },
+    "post_id": "18173314117473192",
+    "id": "18173314117473192"
   }
 ]
