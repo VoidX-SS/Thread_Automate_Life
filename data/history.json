@@ -5907,5 +5907,65 @@
       ]
     },
     "post_id": "18000879429119979"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-15T11:30:28.739821+00:00",
+    "slot": "2026-12-15:h18",
+    "id": "18004188827820907",
+    "seed_id": "brn_026_ego_depletion_decision_fatigue",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Lý do lúc 10 giờ tối bạn rất khó tự chọn bữa khuya hay giữ kỷ luật không phải vì ý chí kém.\n\nĐó là lúc ngân sách ra quyết định trong ngày đã cạn sạch sau hàng trăm lựa chọn nhỏ từ sáng.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 94,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-15",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 8,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18004188827820907"
   }
 ]
