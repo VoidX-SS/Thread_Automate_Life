@@ -5802,5 +5802,54 @@
       ]
     },
     "post_id": "18003492911822109"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-15T04:30:27.778079+00:00",
+    "slot": "2026-12-15:h11",
+    "seed_id": "reserve_v32_experience_poll",
+    "pillar": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Giả sử có cỗ máy tạo ra cả đời hạnh phúc, yêu thương và thành công y như thật; bước vào là bạn quên mình đang ở trong máy.\n\nNếu cảm giác vui giống hệt nhau, bạn chọn bên nào?",
+    "thread_replies": [],
+    "poll_options": [
+      "Vào máy sống êm",
+      "Ở lại đời thật"
+    ],
+    "topic": "dilemma",
+    "followup_reply": "",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-15",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "failed:JSONDecodeError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "failed:JSONDecodeError"
+        }
+      ]
+    },
+    "post_id": "18249965758313713",
+    "id": "18249965758313713"
   }
 ]
