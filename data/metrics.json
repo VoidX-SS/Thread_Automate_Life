@@ -2061,6 +2061,18 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-15T00:31:27.035564+00:00",
+        "age_hours": 68.02,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
       }
     },
     "18156026191503607": {
@@ -2101,6 +2113,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
+      },
+      "h72": {
+        "views": 91,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-15T00:31:27.035564+00:00",
+        "age_hours": 65.02,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
       }
     },
     "18151830610570658": {
@@ -2112,6 +2136,18 @@
         "quotes": 0,
         "collected_at": "2026-12-13T07:30:52.155920+00:00",
         "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-15T00:31:27.035564+00:00",
+        "age_hours": 61.02,
         "source": "threads_api",
         "format": "dilemma_poll",
         "pillar": "dilemma"
@@ -2199,6 +2235,20 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "philosophy"
+      }
+    },
+    "17958106179301913": {
+      "h24": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-15T00:31:27.035564+00:00",
+        "age_hours": 24.02,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
       }
     }
   }
