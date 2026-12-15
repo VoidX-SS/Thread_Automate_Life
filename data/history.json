@@ -5851,5 +5851,61 @@
     },
     "post_id": "18249965758313713",
     "id": "18249965758313713"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-15T07:30:27.429383+00:00",
+    "slot": "2026-12-15:h14",
+    "id": "18000879429119979",
+    "seed_id": "dil_046_truth_about_self",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Nếu có một cuốn sổ ghi chính xác điểm yếu thật và đánh giá không che giấu của mọi người về bạn, bạn có dám mở ra đọc không?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [
+      "Mở đọc ngay",
+      "Đóng lại cho êm"
+    ],
+    "source": "gemini_editor",
+    "editor_score": 95,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-15",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 5,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18000879429119979"
   }
 ]
