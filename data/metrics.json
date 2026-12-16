@@ -2191,6 +2191,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 12,
+        "likes": 1,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-16T00:31:03.504264+00:00",
+        "age_hours": 68.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "philosophy"
       }
     },
     "18144999469543417": {
@@ -2231,6 +2243,18 @@
         "source": "threads_api",
         "format": "dilemma_poll",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 42,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-16T00:31:03.504264+00:00",
+        "age_hours": 61.01,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
       }
     },
     "18081947954442512": {
@@ -2242,6 +2266,18 @@
         "quotes": 0,
         "collected_at": "2026-12-14T07:34:24.901107+00:00",
         "age_hours": 24.07,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 33,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-16T00:31:03.504264+00:00",
+        "age_hours": 65.01,
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "human_paradox"
@@ -2315,6 +2351,34 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "brain_glitch"
+      }
+    },
+    "18249965758313713": {
+      "h24": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-16T00:31:03.504264+00:00",
+        "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "dilemma_poll",
+        "pillar": "dilemma"
+      }
+    },
+    "18003492911822109": {
+      "h24": {
+        "views": 32,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-16T00:31:03.504264+00:00",
+        "age_hours": 24.01,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
       }
     }
   }
