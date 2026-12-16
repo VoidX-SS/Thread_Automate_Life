@@ -6249,5 +6249,44 @@
       ]
     },
     "post_id": "18082184360442951"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-16T14:30:32.905017+00:00",
+    "slot": "2026-12-16:h21",
+    "seed_id": "reserve_v32_memory_erase",
+    "pillar": "dilemma",
+    "format": "micro_dilemma",
+    "topic_tag": "Tâm lý học",
+    "text": "Nếu có một nút bấm xóa sạch ký ức về lần tan vỡ đau nhất đời bạn, nhưng bạn cũng mất luôn sự trưởng thành rút ra từ nó.\n\nBạn bấm xóa cho nhẹ đầu hay giữ nguyên cả vết sẹo?",
+    "thread_replies": [],
+    "poll_options": [],
+    "topic": "dilemma",
+    "followup_reply": "",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-16",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 5,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 7,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_HTTP503",
+          "attempts": 2,
+          "status": "failed:APIError"
+        }
+      ]
+    },
+    "post_id": "17916455082481554",
+    "id": "17916455082481554"
   }
 ]
