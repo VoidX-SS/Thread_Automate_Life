@@ -2420,6 +2420,20 @@
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
       }
+    },
+    "18173314117473192": {
+      "h24": {
+        "views": 14,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-16T11:31:46.041941+00:00",
+        "age_hours": 21.02,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
+      }
     }
   }
 }
