@@ -6073,5 +6073,75 @@
       ]
     },
     "post_id": "17960951340325906"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-16T04:30:27.929940+00:00",
+    "slot": "2026-12-16:h11",
+    "id": "18380768800245624",
+    "seed_id": "brn_006_tetris_effect",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "decode_chain",
+    "topic_tag": "Tâm lý học",
+    "text": "Vì sao làm một việc lặp đi lặp lại cả ngày xong, tối nhắm mắt đi ngủ trong đầu vẫn tự động chạy tiếp cảnh đó như chưa hề tắt máy?",
+    "thread_replies": [
+      "Tâm lý học gọi đây là Hiệu ứng Tetris.\n\nKhi bạn tập trung quá lâu vào một hoạt động có quy luật lặp lại, bộ não không kịp xả quán tính khi bạn rời bàn làm việc hay đặt điện thoại xuống.",
+      "Kết quả là não tiếp tục áp khuôn mẫu đó lên thế giới thật. Chơi game xếp gạch xong ra đường nhìn đâu cũng muốn xoay cho khớp, làm bảng tính cả ngày thì tối nằm mơ cũng thấy dòng kẻ, còn soi tin nhắn quá kỹ thì gặp ai cũng vô thức phân tích từng chữ.",
+      "Đó không phải vì bạn chăm chỉ quá mức, mà là dấu hiệu não đang bị kẹt trong một vòng lặp quen thuộc và cần được đổi cảnh.\n\nThứ gần nhất từng khiến bạn nhắm mắt lại vẫn thấy hiện lên trong đầu là gì?"
+    ],
+    "followup_reply": "Tâm lý học gọi đây là Hiệu ứng Tetris.\n\nKhi bạn tập trung quá lâu vào một hoạt động có quy luật lặp lại, bộ não không kịp xả quán tính khi bạn rời bàn làm việc hay đặt điện thoại xuống.",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 80,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-16",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 3,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "failed:ValueError"
+        },
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18380768800245624",
+    "followup_post_id": "18100994942701623",
+    "followup_post_ids": [
+      "18100994942701623",
+      "18215667172318899",
+      "18123139826093756"
+    ]
   }
 ]
