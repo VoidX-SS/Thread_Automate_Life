@@ -6500,5 +6500,58 @@
       ]
     },
     "post_id": "18108528086380004"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-17T14:30:30.134996+00:00",
+    "slot": "2026-12-17:h21",
+    "id": "18198915340420051",
+    "seed_id": "dil_027_smart_sad_vs_simple_happy",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "micro_dilemma",
+    "topic_tag": "Tâm lý học",
+    "text": "Hiểu quá rõ cách người ta đối xử với nhau khiến bạn khó bị lừa, nhưng cũng làm lòng mình hiếm khi thấy nhẹ nhõm. Còn người ít nghĩ sâu lại dễ vui với những điều nhỏ xíu mỗi ngày.\n\nBạn chọn tỉnh táo mà cô đơn, hay đơn giản để thấy đủ?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-17",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 3,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 12,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18198915340420051"
   }
 ]
