@@ -6447,5 +6447,58 @@
       ]
     },
     "post_id": "18121584440045333"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-17T11:30:35.412821+00:00",
+    "slot": "2026-12-17:h18",
+    "id": "18108528086380004",
+    "seed_id": "brn_044_affect_labeling",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Viết ra giấy chính xác mình đang khó chịu vì điều gì không phải là mẹo sáo ngữ.\n\nĐó là thao tác chuyển dữ liệu từ vùng cảm xúc hỗn độn sang vùng phân tích.\n\nChỉ riêng việc gọi đúng tên nỗi buồn cũng đủ làm dịu đi sức ép trong đầu.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-17",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 2,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 10,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18108528086380004"
   }
 ]
