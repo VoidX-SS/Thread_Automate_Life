@@ -2347,6 +2347,18 @@
         "source": "threads_api",
         "format": "decode_chain",
         "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 57,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-17T00:31:09.107259+00:00",
+        "age_hours": 65.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "human_paradox"
       }
     },
     "18504875491105046": {
@@ -2358,6 +2370,18 @@
         "quotes": 0,
         "collected_at": "2026-12-15T07:33:53.423857+00:00",
         "age_hours": 20.06,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "philosophy"
+      },
+      "h72": {
+        "views": 59,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-17T00:31:09.107259+00:00",
+        "age_hours": 61.01,
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "philosophy"
@@ -2445,6 +2469,34 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "human_paradox"
+      }
+    },
+    "18380768800245624": {
+      "h24": {
+        "views": 0,
+        "likes": 0,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-17T00:31:09.107259+00:00",
+        "age_hours": 20.01,
+        "source": "threads_api",
+        "format": "decode_chain",
+        "pillar": "brain_glitch"
+      }
+    },
+    "17960951340325906": {
+      "h24": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-17T00:31:09.107259+00:00",
+        "age_hours": 24.01,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
       }
     }
   }

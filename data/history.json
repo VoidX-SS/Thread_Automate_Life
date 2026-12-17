@@ -6288,5 +6288,58 @@
     },
     "post_id": "17916455082481554",
     "id": "17916455082481554"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-17T00:30:28.574301+00:00",
+    "slot": "2026-12-17:h07",
+    "id": "18234692452331628",
+    "seed_id": "brn_041_subvocalization",
+    "pillar": "brain_glitch",
+    "topic": "brain_glitch",
+    "format": "repost_manifesto",
+    "topic_tag": "Tâm lý học",
+    "text": "Ngay lúc đọc dòng này,\ncó một giọng nói trong đầu bạn đang phát âm từng chữ với ngữ điệu rất riêng.\n\nCổ họng không hề phát ra tiếng,\nnhưng cơ lưỡi vẫn khẽ cử động để bạn hiểu câu chữ sâu hơn.",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [],
+    "source": "gemini_editor",
+    "editor_score": 100,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-17",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 2,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-4-hydrogen",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "18234692452331628"
   }
 ]
