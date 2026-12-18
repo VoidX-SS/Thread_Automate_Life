@@ -2668,6 +2668,20 @@
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
       }
+    },
+    "18198915340420051": {
+      "h24": {
+        "views": 14,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-18T11:34:05.087440+00:00",
+        "age_hours": 21.06,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
+      }
     }
   }
 }

@@ -6712,5 +6712,47 @@
       ]
     },
     "post_id": "17928229194460400"
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-18T11:30:35.436603+00:00",
+    "slot": "2026-12-18:h18",
+    "seed_id": "reserve_v32_ultimatum_poll",
+    "pillar": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Một người lạ được cho 10 triệu để chia cho bạn. Bạn đồng ý thì cả hai lấy tiền, bạn từ chối thì cả hai trắng tay.\n\nHọ giữ 9 triệu và chỉ chia bạn 1 triệu, bạn chọn gì?",
+    "thread_replies": [],
+    "poll_options": [
+      "Nhận 1 triệu",
+      "Hủy, trắng tay"
+    ],
+    "topic": "dilemma",
+    "followup_reply": "",
+    "source": "curated_reserve",
+    "engine_version": "3.2",
+    "editor_score": null,
+    "trend_used": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-18",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 0,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 9,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "failed:APIError"
+        }
+      ]
+    },
+    "post_id": "17982188672984064",
+    "id": "17982188672984064"
   }
 ]
