@@ -2529,6 +2529,18 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "human_paradox"
+      },
+      "h72": {
+        "views": 14,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-18T04:33:52.456098+00:00",
+        "age_hours": 62.06,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
       }
     },
     "18380768800245624": {
@@ -2627,6 +2639,20 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "brain_glitch"
+      }
+    },
+    "18121584440045333": {
+      "h24": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-18T04:33:52.456098+00:00",
+        "age_hours": 21.06,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "philosophy"
       }
     }
   }
