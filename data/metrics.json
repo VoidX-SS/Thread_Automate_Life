@@ -2654,6 +2654,20 @@
         "format": "repost_manifesto",
         "pillar": "philosophy"
       }
+    },
+    "18108528086380004": {
+      "h24": {
+        "views": 40,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-18T07:34:22.631717+00:00",
+        "age_hours": 20.06,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "brain_glitch"
+      }
     }
   }
 }
