@@ -2569,6 +2569,18 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-18T14:32:45.381537+00:00",
+        "age_hours": 62.04,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
       }
     },
     "18118717745142276": {
