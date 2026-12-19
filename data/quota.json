@@ -99,6 +99,10 @@
     },
     "2026-12-18": {
       "gemini-3.5-flash-lite": 14
+    },
+    "2026-12-19": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.5-flash-lite": 2
     }
   }
 }
