@@ -2659,6 +2659,18 @@
         "source": "threads_api",
         "format": "micro_dilemma",
         "pillar": "dilemma"
+      },
+      "h72": {
+        "views": 20,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-19T04:33:59.469591+00:00",
+        "age_hours": 62.06,
+        "source": "threads_api",
+        "format": "micro_dilemma",
+        "pillar": "dilemma"
       }
     },
     "18134636096485770": {
@@ -2757,6 +2769,20 @@
         "source": "threads_api",
         "format": "repost_manifesto",
         "pillar": "philosophy"
+      }
+    },
+    "17928229194460400": {
+      "h24": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "collected_at": "2026-12-19T04:33:59.469591+00:00",
+        "age_hours": 21.06,
+        "source": "threads_api",
+        "format": "repost_manifesto",
+        "pillar": "human_paradox"
       }
     }
   }

@@ -6884,5 +6884,61 @@
       "18100520369690882",
       "18140921929745330"
     ]
+  },
+  {
+    "mode": "post",
+    "dry_run": false,
+    "at": "2026-12-19T04:30:33.501337+00:00",
+    "slot": "2026-12-19:h11",
+    "id": "17960093064315773",
+    "seed_id": "dil_022_fame_vs_wealth",
+    "pillar": "dilemma",
+    "topic": "dilemma",
+    "format": "dilemma_poll",
+    "topic_tag": "Tâm lý học",
+    "text": "Sự nổi tiếng luôn đi kèm với việc bị quan sát liên tục, làm giảm sự tự do nội tại dù địa vị có tăng lên.\n\nGiữa giàu có hoàn toàn ẩn danh hay ít tiền hơn nhưng được cả thế giới nhớ tên, bạn chọn hướng nào?",
+    "thread_replies": [],
+    "followup_reply": "",
+    "poll_options": [
+      "Giàu và ẩn danh",
+      "Nổi tiếng lưu tên"
+    ],
+    "source": "gemini_editor",
+    "editor_score": 95,
+    "engine_version": "3.2",
+    "trend_context_present": false,
+    "trend_source_counts": {},
+    "model_routing": {
+      "day_vn": "2026-12-19",
+      "flagship_model": "gemini-4-hydrogen",
+      "workhorse_model": "gemini-3.5-flash-lite",
+      "flagship_used_today": 1,
+      "flagship_daily_cap": 20,
+      "workhorse_used_today": 5,
+      "trace": [
+        {
+          "role": "post_writer",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": "flagship_error_RuntimeError",
+          "attempts": 2,
+          "status": "ok_after_fallback"
+        },
+        {
+          "role": "post_screener",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        },
+        {
+          "role": "post_chief_editor",
+          "model": "gemini-3.5-flash-lite",
+          "fallback": null,
+          "attempts": 1,
+          "status": "ok"
+        }
+      ]
+    },
+    "post_id": "17960093064315773"
   }
 ]
